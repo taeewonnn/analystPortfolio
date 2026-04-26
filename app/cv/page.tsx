@@ -233,7 +233,7 @@ export default function CV() {
 
           <section className="border-t border-gray-200 pt-8">
             <a
-              href="/Resume of Han Tae Won pdf"
+              href="/resume.pdf"
               download
               className="inline-block rounded-lg bg-gray-900 px-6 py-3 font-medium text-white transition-colors hover:bg-gray-800"
             >
